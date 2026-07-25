@@ -30,9 +30,9 @@
 
 ## 🎥 Demo
 
-<div align="center">
-  <video src="https://github.com/KevenLucas01/SleepGuardian_EN/raw/main/assets/SleepGuardian.mp4" width="100%" controls="controls" muted="muted"></video>
-</div>
+
+https://github.com/user-attachments/assets/92811bc8-d008-46d6-8b90-4ba3fb0b5fd8
+
 
 ---
 ## 📋 About
